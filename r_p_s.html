@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissors</title>
+    <link rel="stylesheet" href="r_p_s.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="status-text" id="status-text">Click on the button to start the game</div>
+        <div class="box">
+            <button class="rock">
+                ✊
+            </button>
+            <button class="paper">
+                ✋
+            </button>
+            <button class="scissors">
+                ✌
+            </button>
+        </div>
+        <div class="bottom-panel">
+            <div class="score">You: <span id="user-score">0</span></div>
+            <button class="reset-button">
+                Reset
+            </button>
+            <div class="score">Comp: <span id="comp-score">0</span></div>
+        </div>
+    </div>
+    <script src="r_p_s.js"></script>
+</body>
+
+</html>
